@@ -3,13 +3,23 @@
 - Sou um aluno no primeiro período da faculdade na Cesar School, realizando a graduação no curso de Ciência da Computação
 
 ### *PROFICIÊNCIAS*
-- Domínio sobre a língua inglesa
+- Domínio sobre a língua inglesa nível C1
 - Básicos de JavaScript
 - Proficiência em Python
 - Básicos de C+
+- Java
+- C
+- SQL e MySQL
 
 ### *PROJETOS*
-### No momento estou participando da prototipação de um software que busca criar um espaço onde receitas culinárias podem ser compartilhadas
+### Site que busca criar um espaço onde receitas culinárias podem ser compartilhadas usando Django
+[Wondercooking](https://github.com/AnzinFelipe/Wondercooking)
+### Projeto para o JC (Jornal do Commercio), que se baseou na criação de um site com mudanças no layout e funcionalidades para reter cliques em Django
+[Lumen](https://github.com/AnzinFelipe/Lumen)
+### Site que serve como calculadora para consultar custos entre o uso de cartões digitais e físicos para a Edenred em Java
+[Ecoar](https://github.com/neivals/Ecoar)
+### Sistema de gerenciamento e automação de pedidos para cafeterias, restaurantes e derivados feito em Java
+[Coffee_n_Sweets](https://github.com/telmelo/coffee_n_sweets)
 ### Ja criei um jogo No-Code na plataforma Bitsy, usando das ferramentas para criar uma aventura com Puzzles
 [Jogo Bitsy](https://thiagoneiva.itch.io/aventura-nos-sonhos)
 ### *CONQUISTAS*
